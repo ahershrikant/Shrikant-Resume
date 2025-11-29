@@ -1,0 +1,321 @@
+%-------------------------
+% Resume in Latex
+% Author : Tejas Khairnar
+%------------------------
+
+%---- Required Packages and Functions ----
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{wrapfig}
+\usepackage{lipsum}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\usepackage{fontawesome}
+\usepackage[most]{tcolorbox}
+
+
+% Set the margins
+\geometry{left=0.85cm, top=0.3cm, right=0.85cm, bottom=0cm}
+
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumePOR}[3]{
+\vspace{0.5mm}\item[]
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \hspace{-3mm}{#1}:\hspace{1mm} & \hspace*{0pt}\hfill{\footnotesize{ #3}} \vspace{-0.5mm}\\ \hspace{-2.9mm}#2 
+    \end{tabular*}
+    \vspace{0mm}
+}
+
+\newcommand{\resumeExp}[4]{
+\vspace{0mm}\item[]
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \hspace{-4.4mm} \small\textbf{#1} & {\footnotesize{#3}}\vspace{-1.2mm}\\
+        \hspace{-4.3mm} \footnotesize{\text{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-6.1mm}
+}
+
+\newcommand{\resumeProject}[4]{
+\vspace{0mm}\item[]
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \hspace{-4.4mm} \small\textbf{#1} & {\footnotesize{#3}}\vspace{-1mm}\\
+        \hspace{-4.3mm} \footnotesize{\text{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-6.5mm}
+}
+
+\newcommand{\resumeEdu}[4]{
+\vspace{0mm}\item[]
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \hspace{-4.3mm} \small\textbf{#1} & \footnotesize{#3}\vspace{-1mm} \\
+        \hspace{-4.3mm} \footnotesize{#2} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-3.2mm}
+}
+
+\newcommand{\resumeAchieve}[3]
+{
+\hspace{-3.1mm}\textbf{ #1} & {#2} & \hspace{3mm}\footnotesize{#3}
+\vspace{0mm}\\
+}
+
+
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm,itemsep=-2.5mm]}
+
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-1.5mm}}
+
+\renewcommand{\arraystretch}{1}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+%---- End of Packages and Functions ------
+
+
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%
+
+\newcommand{\name}{Shrikant Aher} % Your Name
+
+\newcommand{\course}{B.E - Computer Engineering} % Your Course
+\newcommand{\roll}{72288657J} % Your Roll No.
+\newcommand{\phone}{9404902699} % Your Phone Number
+\newcommand{\emaila}{aniketchakkarwar9692@gmail.com} %Email 1
+\newcommand{\github}{Aniket-222000} %Github
+\newcommand{\website}{https://masterportfolio.netlify.app/} %Website
+\newcommand{\linkedin}{xxxxxxxxx} %linkedin
+
+
+
+\begin{document}
+\fontfamily{cmr}\selectfont
+
+
+%----------HEADING-----------------
+\begin{center}
+    \LARGE{\textbf{\name}}
+\end{center}
+\vspace{-3.5mm}
+\begin{center}
+    \small{\href{https://github.com/Aniket-222000/}{\faGithub \hspace{0.2mm} Aniket-222000} |  \href{https://www.linkedin.com/in/aniket-chakkarwar/}{\faLinkedinSquare \hspace{0.2mm} LinkedIn} | \href{https://aniketchakkarwar9692@gmail.com}{\faEnvelope \hspace{0.2mm} aniketchakkarwar9692@gmail.com} | \faPhone \hspace{0.2mm} +91-9404902699 }
+\end{center}
+\vspace{-3mm}
+
+
+% ---------Summery----------------------
+\section{\textbf {Summery}}
+\vspace{0.2mm}
+
+QA Automation Engineer with hands-on experience in automation testing and front-end development, combining 1.8 years of web development experience with current SDET experience at Infosys. Skilled in designing and executing automation frameworks using Selenium, Java, TestNG, and BDD, with strong knowledge of web technologies, MySQL, and AWS services. Proven ability to collaborate with cross-functional teams, enhance test coverage, and drive quality engineering practices in fast-paced environments.
+
+\vspace{-2.5mm}
+
+% ---------- Technical Skills -----------------
+\section{\textbf{Technical Skills}}
+\vspace{0.2mm}
+
+% \small{\begin{tabular*}{\textwidth}[t]{p{0.5\textwidth} p{0.5\textwidth}}
+
+% \hspace{-3.1mm}{\textbf{Programming languages:} C++, C, Python, C\#, Java} \\
+{\textbf{Automation \& Programming:} Java, Selenium WebDriver, TestNG, BDD (Cucumber)} \\  
+\hspace{-3.1mm}{\textbf{Web Development:} HTML, CSS, JavaScript, Bootstrap, JSP} \\
+{\textbf{Database:} MySQL}
+\\
+{\textbf{Cloud Technologies:} AWS EC2, S3, SES, IAM, SMTP }
+\\
+{\textbf{Tools \& Platforms:} Eclipse, GitHub, Apache Tomcat, cPanel, Plesk}
+\\
+{\textbf{Operating Systems:} Windows, Linux}
+
+\vspace{-2.5mm}
+
+
+%-----------EXPERIENCE-----------------
+\section{\textbf {Experience}}
+\resumeSubHeadingListStart
+
+\resumeExp
+{Infosys}
+{System Engineer (SDET)}
+{Sep 2024 - Aug 2025}
+{Present}
+\vspace{1.5mm}
+
+\resumeItemListStart
+\item[$\bullet$] Completed SDET training and currently contributing to automation testing projects
+\item[$\bullet$] Designed, developed, and executed automated test scripts using Selenium, Java, TestNG, and BDD.
+\item[$\bullet$]  Participated in defining QA scope, automation strategy, and framework enhancements.
+\item[$\bullet$]  Worked closely with developers and business analysts to understand requirements and ensure product quality.
+\item[$\bullet$] Promoted shift-left practices by encouraging early testing and automation-focused approaches.
+
+
+\resumeItemListEnd
+
+
+\resumeExp
+{Ignite Digital Hub}
+{Front-End Developer}
+{Jan 2023 - Sept 2024}
+{Pune}
+\vspace{2.5mm}
+\resumeItemListStart
+\item[$\bullet$] Developed responsive and interactive web applications using HTML, CSS, JavaScript, Bootstrap.
+\item[$\bullet$] Worked on Java/JSP backend integrations and managed MySQL database operations.
+\item[$\bullet$] Implemented and managed cloud-based deployments using AWS EC2, S3, SES, IAM.
+\item[$\bullet$] Configured and maintained hosting environments using cPanel and Plesk.
+\item[$\bullet$] Collaborated with stakeholders and followed SDLC processes for timely and quality delivery.
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-2.5mm}
+
+%-----------PROJECTS-----------------
+\section{\textbf {Projects}}
+\resumeSubHeadingListStart
+
+\resumeProject
+{Automation Testing Framework \hspace{0.5em} \href{https://github.com/Aniket-222000/MERN-Azure-ResearchPaperApplication}{\faGithub}}
+{} %Project Name, Location Name
+{} %Event Dates
+{} 
+\vspace{-2mm}
+\resumeItemListStart
+\item[$\bullet$] Built and executed automated test suites for functional, regression, and release testing.
+\item[$\bullet$] Designed BDD test scenarios and TestNG-based execution structure.
+\item[$\bullet$] Enhanced automation stability by integrating reusable page objects and utility components.
+\resumeItemListEnd
+
+
+% \resumeProject
+% {Expense Tracker} %Project Name
+% {} %Project Name, Location Name
+% {} %Event Dates
+% {\href{https://github.com/Aniket-222000/springboot-ExpenseTracker-WebApp}{git.io/xxxx}} %Website
+% \resumeItemListStart
+% \item[$\bullet$] Implemented authentication \& authorization using Spring Security, securing 6+ REST endpoints and enforcing role-based access control, integrating Thymeleaf for responsive UI.
+% \item[$\bullet$] Developed full CRUD operations and 3 server-side filters (date, category, amount), enabling efficient expense management and improving user experience.
+% \resumeItemListEnd
+
+\resumeProject
+{Cloud-Based Web Application \hspace{0.5em} \href{https://github.com/Aniket-222000/Investopedia-Blogging-Website}{\faGithub}} %Project Name
+{} %Project Name, Location Name
+{} %Event Dates
+{} %Website
+\vspace{-2mm}
+\resumeItemListStart
+\item[$\bullet$] Developed front-end UI and integrated dynamic content using MySQL database.
+\item[$\bullet$] Managed deployment on AWS (EC2, S3, SES, IAM).
+\item[$\bullet$] Ensured website stability, configuration management, and environment readiness.
+\resumeItemListEnd
+
+
+% \resumeProject
+% {Other Projects}{}{}{}
+% \vspace{-3.5mm}
+% \resumeItemListStart
+% \item[$\bullet$] \textbf{Project 4 \raisebox{-0.3mm}{\href{https://github.com/}{\footnotesize\faExternalLink}} :} Project Description
+
+% \item[$\bullet$] \textbf{Project 5 \raisebox{-0.3mm}{\href{https://github.com/}{\footnotesize\faExternalLink}} :} Project Description
+
+% \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\vspace{-5.5mm}
+
+% \section{Achievements}
+\vspace{0.2mm}
+% % \small{\begin{tabular*}{\textwidth}[t]{p{0.22\textwidth} p{0.68\textwidth}@{\extracolsep{\fill}}r}
+
+
+% \resumeItemListStart
+% \item[$\bullet$] Codechef 4 Star Ranking and Div. 2 Starters 173 Global Rank - 10. 
+% \item[$\bullet$] Coding Ninjas CodeKaze '23 AIR 747, College Rank 1
+% \item[$\bullet$] Expert Positioned at Codeforces with the highest rating 1836.
+% \item[$\bullet$] 5 star in Java and C++ on HackerRank.
+% \item[$\bullet$] 2 Star on CodeChef placing in the top 3.24\% of users on the platform with the highest rating of 1561.
+% \item[$\bullet$] Solve 600+ Problems on Leetcode.
+
+
+
+
+
+% \resumeItemListEnd
+
+
+% \end{tabular*}}
+
+\vspace{-0.2mm}
+
+
+
+
+% \small{\begin{tabular*}{\textwidth}[t]{p{\textwidth}}
+% \hspace{-3.1mm}\textbf{ Computer Science: }{Deep Learning, Data Structures and Algorithms, Databases, Operating Systems, Computer Networks}\\
+% \hspace{-3.1mm}\textbf{ Mathematics: }{Optimization, Discrete Maths, Probability and Random Processes, Number Theory, Linear Algebra}
+% \end{tabular*}}
+
+% \vspace{-2.5mm}
+
+
+%-----------EDUCATION-----------------
+
+\vspace{2.5mm}
+\section{\textbf {Education}}
+
+\resumeSubHeadingListStart
+\resumeEdu
+{Shivaji University, Kolhapur} 
+{Bachelor of Engineering in Computer Engineering} 
+{January 2019 - July 2022} %Event Dates
+{CGPA : 8.46} %Website
+\resumeSubHeadingListEnd
+\vspace{-1.5mm}
+
+% --------------------------------------
+
+
+\section{\textbf {Certifications}}
+\vspace{0.4mm}
+
+
+\resumeSubHeadingListStart
+\item Microsoft Certified: Azure Fundamentals \hfill \href{https://www.microsoft.com/learn/certifications/azure-fundamentals/}{\textcolor{blue}{Certificate}}
+
+\item Microsoft Certified: Azure Developer Associate  \hfill \href{https://www.microsoft.com/learn/certifications/azure-developer/}{\textcolor{blue}{Certificate}}
+\resumeSubHeadingListEnd
+\hspace*{2mm}\rule{-0.1\textwidth}{0.1mm}
+\vspace{0mm}
+
+%-------------------------------------------
+\end{document}
+
